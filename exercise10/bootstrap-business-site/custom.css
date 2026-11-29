@@ -1,0 +1,81 @@
+:root {
+  --brand-ink: #132238;
+  --brand-blue: #1d4ed8;
+  --brand-teal: #0f766e;
+  --brand-soft: #eef7ff;
+  --brand-line: #d6e4f0;
+}
+
+body {
+  color: var(--brand-ink);
+  background: #eadbdb;
+}
+
+.site-header {
+  background: #ded2d2;
+  border-bottom: 1px solid var(--brand-line);
+}
+
+.brand-link {
+  color: var(--brand-ink);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.brand-mark {
+  width: 40px;
+  height: 40px;
+}
+
+.hero-section {
+  background:
+    radial-gradient(circle at top left, rgba(29, 78, 216, 0.14), transparent 32rem),
+    linear-gradient(135deg, #f8fbff 0%, var(--brand-soft) 100%);
+}
+
+.hero-media img,
+.proof-media img {
+  width: 100%;
+  max-height: 360px;
+  border-radius: 1.5rem;
+  object-fit: cover;
+}
+
+.eyebrow {
+  color: var(--brand-teal);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.service-number {
+  color: var(--brand-blue);
+  font-weight: 800;
+}
+
+.service-item,
+.client-card,
+.contact-form {
+  border: 1px solid var(--brand-line);
+  border-radius: 1rem;
+  background: #ffffff;
+}
+
+.client-card {
+  min-height: 96px;
+}
+
+.client-card img {
+  max-width: 132px;
+}
+
+.proof-section,
+.contact-section {
+  background: #f8fbff;
+}
+
+.site-footer {
+  background: var(--brand-ink);
+  color: #ffffff;
+}
