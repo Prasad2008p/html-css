@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maya Chen Portfolio</title>
+    <link rel="stylesheet" href="vendor/bootstrap-5.3.9/css/bootstrap.min.css">
+    <link rel="stylesheet" href="custom.css">
+    <script defer src="vendor/bootstrap-5.3.9/js/bootstrap.bundle.min.js"></script>
+  </head>
+  <body>
+    <header id="top" class="site-header">
+      <nav class="navbar navbar-expand-lg py-3" aria-label="Main navigation">
+        <div class="container">
+          <a class="brand-link navbar-brand" href="#top">Maya Chen</a>
+
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainMenu"
+            aria-controls="mainMenu"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div id="mainMenu" class="collapse navbar-collapse justify-content-end">
+            <div class="menu-links navbar-nav gap-lg-4">
+              <a class="nav-link" href="#services">What I build</a>
+              <a class="nav-link" href="#skills">Skills</a>
+              <a class="nav-link" href="#projects">Projects</a>
+              <a class="nav-link" href="#feedback">Feedback</a>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section id="intro" class="hero-section py-5" aria-labelledby="page-title">
+        <div class="container">
+          <div class="row g-4 align-items-center">
+            <div class="col-lg-6 hero-media">
+              <img
+                class="img-fluid rounded-4"
+                src="images/developer-desk.png"
+                alt="Developer working at a laptop on a bright desk."
+              >
+            </div>
+
+            <div class="col-lg-6 hero-copy">
+              <p class="eyebrow mb-2">Front-end developer</p>
+              <h1 id="page-title" class="display-5 fw-bold mb-3">Hi, I'm Maya</h1>
+              <p class="lead mb-4">
+                I build clean, responsive websites with HTML, CSS, and
+                Bootstrap. This portfolio collects my page layouts, interface
+                practice, and project notes.
+              </p>
+              <div class="hero-actions d-flex flex-wrap gap-2">
+                <a class="btn btn-primary" href="#services">What I build</a>
+                <a class="btn btn-outline-primary" href="#projects">View projects</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="services" class="services-section py-5" aria-labelledby="services-title">
+        <div class="container">
+          <h2 id="services-title" class="text-center mb-4">What I build</h2>
+
+          <div class="service-list row g-4">
+            <div class="col-sm-6 col-lg-4">
+              <article class="service-item text-center h-100 p-3">
+                <div class="service-mark d-flex align-items-center justify-content-center mx-auto mb-3">P</div>
+                <h3 class="h5">Pages</h3>
+                <p class="mb-0">Landing pages with clear sections and direct calls to action.</p>
+              </article>
+            </div>
+
+            <div class="col-sm-6 col-lg-4">
+              <article class="service-item text-center h-100 p-3">
+                <div class="service-mark d-flex align-items-center justify-content-center mx-auto mb-3">C</div>
+                <h3 class="h5">Components</h3>
+                <p class="mb-0">Cards, forms, navigation, and reusable content blocks.</p>
+              </article>
+            </div>
+
+            <div class="col-sm-6 col-lg-4">
+              <article class="service-item text-center h-100 p-3">
+                <div class="service-mark d-flex align-items-center justify-content-center mx-auto mb-3">R</div>
+                <h3 class="h5">Responsive</h3>
+                <p class="mb-0">Layouts that stay readable on mobile, tablet, and desktop screens.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="skills-section py-5" aria-labelledby="skills-title">
+        <div class="container">
+          <h2 id="skills-title" class="mb-2">Skills</h2>
+          <p class="mb-4">
+            Add Bootstrap progress bars for these skills. The visible width and
+            the accessible value should describe the same percentage.
+          </p>
+
+          <div class="skill-list">
+            <div class="skill-item mb-4">
+              <div class="d-flex justify-content-between mb-2">
+                <span class="fw-semibold">HTML and CSS</span>
+                <span>90%</span>
+              </div>
+              <div
+                class="progress"
+                role="progressbar"
+                aria-label="HTML and CSS skill level"
+                aria-valuenow="90"
+                aria-valuemin="0"
+                aria-valuemax="100"
+              >
+                <div class="progress-bar" style="width: 90%"></div>
+              </div>
+            </div>
+
+            <div class="skill-item mb-4">
+              <div class="d-flex justify-content-between mb-2">
+                <span class="fw-semibold">Bootstrap classes</span>
+                <span>85%</span>
+              </div>
+              <div
+                class="progress"
+                role="progressbar"
+                aria-label="Bootstrap classes skill level"
+                aria-valuenow="85"
+                aria-valuemin="0"
+                aria-valuemax="100"
+              >
+                <div class="progress-bar" style="width: 85%"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="d-flex justify-content-between mb-2">
+                <span class="fw-semibold">Responsive layout</span>
+                <span>80%</span>
+              </div>
+              <div
+                class="progress"
+                role="progressbar"
+                aria-label="Responsive layout skill level"
+                aria-valuenow="80"
+                aria-valuemin="0"
+                aria-valuemax="100"
+              >
+                <div class="progress-bar" style="width: 80%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="projects-section py-5" aria-labelledby="projects-title">
+        <div class="container">
+          <h2 id="projects-title" class="mb-4">Selected projects</h2>
+
+          <div class="project-list row g-4">
+            <div class="project-item col-md-6">
+              <img
+                class="img-fluid"
+                src="images/project-dashboard.png"
+                alt="Dashboard interface project preview."
+              >
+            </div>
+
+            <div class="project-item col-md-6">
+              <img
+                class="img-fluid"
+                src="images/project-shop.png"
+                alt="Checkout flow project preview."
+              >
+            </div>
+
+            <div class="project-item col-md-6">
+              <img
+                class="img-fluid"
+                src="images/project-mobile.png"
+                alt="Mobile planner project preview."
+              >
+            </div>
+
+            <div class="project-item col-md-6">
+              <img
+                class="img-fluid"
+                src="images/project-landing.png"
+                alt="Landing page project preview."
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="feedback" class="feedback-section py-5" aria-labelledby="feedback-title">
+        <div class="container">
+          <div class="section-intro mb-4">
+            <h2 id="feedback-title">Project feedback</h2>
+            <p class="mb-0">Keep the cards readable before adding polish.</p>
+          </div>
+
+          <div class="feedback-list row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+            <div class="col">
+              <article class="feedback-card card h-100">
+                <div class="card-body">
+                  <p class="card-text">The page made the project goal easy to understand and worked well on my phone.</p>
+                  <p class="fw-semibold mb-0">Aisha Patel</p>
+                  <p class="text-muted small mb-0">Design partner</p>
+                </div>
+              </article>
+            </div>
+
+            <div class="col">
+              <article class="feedback-card card h-100">
+                <div class="card-body">
+                  <p class="card-text">The sections were easy to scan, and each project preview had enough space.</p>
+                  <p class="fw-semibold mb-0">Jon Lee</p>
+                  <p class="text-muted small mb-0">Club lead</p>
+                </div>
+              </article>
+            </div>
+
+            <div class="col">
+              <article class="feedback-card card h-100">
+                <div class="card-body">
+                  <p class="card-text">The layout felt consistent because the cards reused the same spacing pattern.</p>
+                  <p class="fw-semibold mb-0">Mara Gomez</p>
+                  <p class="text-muted small mb-0">Project teammate</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer py-4">
+      <div class="container d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3">
+        <div>
+          <p class="fw-bold mb-1">Maya Chen</p>
+          <p class="small mb-0">Build notes, portfolio links, and contact details belong here.</p>
+        </div>
+
+        <nav class="d-flex flex-wrap gap-3" aria-label="Footer navigation">
+          <a class="text-decoration-none" href="#services">What I build</a>
+          <a class="text-decoration-none" href="#skills">Skills</a>
+          <a class="text-decoration-none" href="#projects">Projects</a>
+          <a class="text-decoration-none" href="#feedback">Feedback</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

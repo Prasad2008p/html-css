@@ -1,0 +1,87 @@
+:root {
+  --portfolio-ink: #111827;
+  --portfolio-blue: #2563eb;
+  --portfolio-dark: #1f2933;
+  --portfolio-soft: #f5f7fb;
+  --portfolio-line: #d8e0ea;
+}
+
+body {
+  color: var(--portfolio-ink);
+  background: #ffffff;
+}
+
+.site-header {
+  background: #ffffff;
+  border-bottom: 1px solid var(--portfolio-line);
+}
+
+.brand-link {
+  color: var(--portfolio-ink);
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.menu-links a,
+.site-footer a {
+  color: inherit;
+}
+
+.hero-section {
+  background: #ffffff;
+}
+
+.hero-media img {
+  width: 100%;
+  max-height: 420px;
+  object-fit: cover;
+}
+
+.eyebrow {
+  color: var(--portfolio-blue);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.services-section {
+  background: var(--portfolio-dark);
+  color: #ffffff;
+}
+
+.service-mark {
+  width: 56px;
+  height: 56px;
+  border-radius: 999px;
+  background: var(--portfolio-blue);
+  color: #ffffff;
+  font-weight: 800;
+}
+
+.skills-section,
+.feedback-section {
+  background: var(--portfolio-soft);
+}
+
+.projects-section {
+  background: #0d8bf2;
+  color: #ffffff;
+}
+
+.project-item img {
+  width: 100%;
+  border-radius: 1rem;
+}
+
+.feedback-card {
+  border: 1px solid var(--portfolio-line);
+  border-radius: 1rem;
+  background: #ffffff;
+}
+
+.site-footer {
+  background: var(--portfolio-dark);
+  color: #ffffff;
+}
+ 
