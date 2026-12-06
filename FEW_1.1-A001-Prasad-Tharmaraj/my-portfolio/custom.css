@@ -1,0 +1,67 @@
+
+/* Page background & text */
+body {
+  background-color: #f8fafc;
+  color: #1e293b;
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
+/* Navbar & Footer */
+header,
+footer {
+  background-color: #ffffff;
+  border-color: #cbd5e1 !important;
+}
+
+/* Soft blue-tinted sections */
+#projects,
+#about {
+  background-color: #eff6ff !important;
+  border-color: #bfdbfe !important;
+}
+
+/* Cards, Skill boxes & Form box */
+.card,
+#skills .rounded-3,
+#contact form {
+  background-color: #ffffff !important;
+  border: 1px solid #cbd5e1 !important;
+}
+
+/* Blue border on hover */
+.card:hover,
+#skills .rounded-3:hover {
+  border-color: #2563eb !important;
+}
+
+/* Photo borders */
+.rounded-4 {
+  border: 2px solid #93c5fd !important;
+}
+
+/* Badges */
+.badge {
+  background-color: #dbeafe !important;
+  color: #1e40af !important;
+  border-color: #93c5fd !important;
+}
+
+/* Primary Buttons */
+.btn-dark {
+  background-color: #1d4ed8;
+  border-color: #1d4ed8;
+}
+
+.btn-dark:hover {
+  background-color: #1e40af;
+  border-color: #1e40af;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+section {
+  scroll-margin-top: 75px;
+}
