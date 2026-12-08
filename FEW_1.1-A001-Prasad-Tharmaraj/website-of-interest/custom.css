@@ -296,6 +296,13 @@ h3 {
   }
 }
 
+@media (max-width: 1040px) {
+  .grid-3,
+  .steps-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
 /* Mobile layout */
 @media (max-width: 600px) {
   .hero-grid,
